@@ -1,0 +1,543 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+  /* 1. First, target screens up to 1400px */
+  @media (max-width: 1400px) {
+    body {
+      background-color: rgb(180, 16, 98);
+    }.rws {
+      color: aquamarine;
+      background-color: blue;
+      font-size: 60px;
+    }
+  }
+
+  /* 2. Then screens up to 1200px */
+  @media (max-width: 1200px) {
+    body {
+      background-color: rgb(11, 221, 221);
+    }
+    .container{
+      color: brown;
+      background-color: blueviolet;
+      font-size: 50px;
+    }
+  }
+
+  /* 3. Then screens up to 992px */
+  @media (max-width: 92px) {
+    body {
+      background-color: rgb(104, 55, 93);
+    }
+    .container{
+      color: aqua;
+      background-color: rgb(126, 21, 86);
+      font-size: 30px;
+    }
+  }
+  /* 4. Then screens up to 768px */
+  @media (max-width: 768px) {
+    body {
+      background-color: rgb(105, 8, 68);
+    }
+    .container{
+      color: rgb(24, 137, 141);
+      background-color: rgb(53, 153, 95);
+      font-size: 20px;
+    }
+  }
+
+  /* 5. Finally, screens up to 576px */
+  @media (max-width: 576px) {
+    body {
+      background-color: rgb(231, 78, 7);
+    }
+    .container{
+      color:rgb(58, 88, 22);
+      background-color: black;
+      font-size: 10px;
+    }
+  }
+  header{position: fixed;
+         top: 0;
+         left: 0;
+         z-index: 100%;
+
+  }
+  nav{
+    background-color: rgb(38, 175, 49);
+  }
+    
+ navv{
+  margin-top: 36px;
+  margin-right: 20px;
+  text-decoration: none;
+
+ }
+</style>
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <h4 ms-5>grade 9 student portal</h4><br>
+      <div class="navv"></div>
+      <div class="contiainer"
+      div class="container">
+    <div class="d-flex justify-content-evenly  mb-2rounded">
+<div class="p-2 bg-primary text-white rounded m-4 ">home</div>
+ <div class="p-2 bg-secondary text-white rounded m-4  ">sim</div>
+ <div class="p-2 bg-info text-white rounded m-4 ">register</div>
+ <div class="p-2 bg-warning text-white rounded m-4 ">portal</div>
+<div class="p-2 bg-dark text-white rounded m-4 ">journal</div>
+ <div class="p-2 bg-danger text-white rounded m-4 ">library</div>
+ <div class="p-2 bg-warning text-white rounded m-4 ">contact us</div><br>
+ <nav><a href="">home</a></nav>
+ <nav><a href="">sim</a></nav>
+ <nav><a href="">register</a></nav>
+ <nav><a href="">portal</a></nav>
+
+ 
+
+    </nav>
+  </header><br>
+  <h1>this i</h1>
+  <h2>this is heading</h2>
+  <h3>this is heading</h3>
+  <h4>this is heading</h4>
+  <h5>this is heading</h5>
+  <h6>this is heading</h6>
+  <p>this is paragraph</p>
+  <i><b><u>good morning teacher</u></b></i><br>
+  <del>eman muhab</del>
+  <mark>awolia</mark>
+  <h1 class="text-lowercase text-success">EMAN</h1>
+  <h1 class="text-uppercase text-danger">Nehira </h1>
+  <h1 class=" text-capitalized text-primary">fatuma</h1>
+  <h1 class="text-uppercase text-info">adem</h1>
+  <h1 class="text-lowercase text-muted"> haju</h1>
+  
+  <!--inline list-->
+  <ul class="list-inline">
+  <li class="list-inline">item 1</li>
+  <li class="list-inline">item 2</li>
+  <li class="list-inline">item 3</li>
+  </ul>
+<p>GROUP MEMBER</p>
+    <ol>
+        <li>EMAN MUHAB</li>
+        <li>FATUMA ADEM</li>
+        <li>Nehira Haju</li>
+        <li>Eneb Elias</li>
+    </ol>
+    <!--One Row, 12 Column Page -->
+<div class="container">
+ <div class="row ">
+<div class="col border border-dark p-3">English</div>
+<div class="col border border-dark p-3">Math</div>
+<div class="col border border-dark p-3">Chemistry</div>
+<div class="col border border-dark p-3">Biology</div>
+<div class="col border border-dark p-3">Physics</div>
+<div class="col border border-dark p-3">History</div>
+<div class="col border border-dark p-3">Geography</div>
+<div class="col border border-dark p-3">Economics</div>
+<div class="col border border-dark p-3">SAT</div>
+<div class="col border border-dark p-3">Civics</div>
+<div class="col border border-dark p-3">ICT</div>
+<div class="col border border-dark p-3">Arts</div>
+ </div>
+</div>
+<br>
+ <!--One Row, 6 Column Page --> 
+<div class="container"> 
+    <div class="row bg-success text-white"> 
+<div class="col-sm-2 border border-dark p-3">English</div> 
+<div class="col-sm-2 border border-dark p-3">Math</div> 
+<div class="col-sm-2 border border-dark p-3">Chemo</div> 
+<div class="col-sm-2 border border-dark p-3">Biology</div> 
+<div class="col-sm-2 border border-dark p-3">Physics</div> 
+<div class="col-sm-2 border border-dark p-3">History</div> 
+ </div>
+</div>
+<br>
+<!-- One Row, 6 Column Page --> 
+<div class="container"> 
+<div class="row bg-success text-white"> 
+<div class="col-6 col-sm-4 col-md-2 border border-dark p-3">English</div> 
+<div class="col-6 col-sm-4 col-md-2 border border-dark p-3">Math</div> 
+<div class="col-6 col-sm-4 col-md-2 border border-dark p-3">Chemo</div> 
+<div class="col-6 col-sm-4 col-md-2 border border-dark p-3">Biology</div> 
+<div class="col-6 col-sm-4 col-md-2 border border-dark p-3">Physics</div> 
+<div class="col-6 col-sm-4 col-md-2 border border-dark p-3">History</div>
+</div>
+</div>
+<div class="containerY mt-5"> 
+<div class="row"> 
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2">  
+<div class="bg-primary text-white p-3">Column 1</div> </div> 
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2"> 
+<div class="bg-secondary text-white p-3">Column 2</div> </div> 
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2"> 
+<div class="bg-success text-white p-3">Column 3</div> </div> 
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2"> 
+<div class="bg-danger text-white p-3">Column 4</div> </div> 
+</div> 
+</div>
+<!--fixed-width container-->
+<div class="container bg-info bg-opacity-50 text-dark p-2 mb-1">this is a container</div>
+<!--full- width(fluid) container-->
+<div class="container-fluid bg-success bg-opacity-50  text-white p-2 ">this is a container fluid</div>
+<div class="container">
+  <div class="row">
+  <div class="col bg-danger text-white m-2">home </div>
+  <div class="container"> 
+  <div class="col-6 col-sm-4 col-md-2 p-3"></div>
+  <div class="col bg-info text-dark m-2">AHT </div>
+  <div class="col-6 col-sm-4 col-md-2  p-3"></div>
+  <div class="col bg-secondary text-white m-2"> CCA </div>
+  <div class="col-6 col-sm-4 col-md-2 p-3"></div>
+  <div class="col bg-primary text-green m-2">total</div>
+</div>
+</div>
+<div class="row justify-content-start bg-success m-2"> GOOD </div> 
+<div class="row justify-content-center bg-warning m-2"> MORNING</div> 
+<div class="row justify-content-end bg-danger m-3"> class</div> 
+<div class="row align-items-center m-3"> Are </div> 
+<div class="row align-items-end m-3">our best </div>
+<div class="container"> 
+        <!-- 1. Space-Between --> 
+        <h5 class="mt-3">1. justify-content-between</h5> 
+        <p>Items are placed at the start and end, with equal space between remaining items.</p> 
+        <div class=" d-flex justify-content-between p-3 mb-4 rounded"> 
+            <div class="p-2 bg-dark text-white rounded">Item 1</div> 
+            <div class="p-2 bg-dark text-white rounded">Item 2</div> 
+            <div class="p-2 bg-dark text-white rounded">Item 3</div> 
+        </div> 
+        <!-- 2. Space-Around --> 
+        <h5>2.justify-content-around</h5> 
+        <p> Items have equal space on both sides (outer spaces are half the size of inner spaces).</p> 
+        <div class=" d-flex justify-content-around p-3 mb-4 rounded" > 
+            <div class="p-2 bg-dark text-white rounded">Item 1</div> 
+            <div class="p-2 bg-dark text-white rounded">Item 2</div> 
+            <div class="p-2 bg-dark text-white rounded">Item 3</div> 
+        </div> 
+        <!-- 3. Space-Evenly --> 
+        <h5>3. justify-content-evenly</h5> 
+        <p>All items and outer edges have identical, perfectly equal spacing.</p> 
+        <div class=" d-flex justify-content-evenly p-3 mb-4 rounded" > 
+            <div class="p-2 bg-dark text-white rounded">Item 1</div> 
+            <div class="p-2 bg-dark text-white rounded">Item 2</div> 
+            <div class="p-2 bg-dark text-white rounded">Item 3</div> 
+        </div> 
+    </div> 
+    <div class="container"> 
+        <h5 class="mb-3">Individual Item Alignment (`align-self-*`)</h5> 
+                <!-- Flex Container with a fixed height to show vertical alignment --> 
+        <div class="p-3 rounded text-white" > 
+                      <!-- Aligned to the top --> 
+            <div class="p-3 bg-dark rounded align-self-start "> align-self-start </div> 
+            <!-- Aligned to the middle --> 
+            <div class="p-3 bg-dark rounded align-self-center "> align-self-center </div> 
+            <!-- Aligned to the bottom --> 
+            <div class="p-3 bg-dark rounded align-self-end ">  align-self-end </div> 
+            <!-- Stretched to fill the container height (default behavior) --> 
+            <div class="p-3 bg-dark rounded align-self-stretch"> align-self-stretch </div>
+</div> 
+<!-- Column breaks with col-sm-3--> 
+<div class="container"> 
+<div class="row"> 
+<div class="col-6 col-sm-3 border border-dark p-3">.col-6 .col-sm-3</div> 
+<div class="col-6 col-sm-3 border border-dark p-3">.col-6 .col-sm-3</div> 
+<!-- Force next columns to break to new line --> 
+<div class="w-100"></div> 
+<div class="col-6 col-sm-3 border border-dark p-3">.col-6 .col-sm-3</div> 
+<div class="col-6 col-sm-3 border border-dark p-3">.col-6 .col-sm-3</div> 
+</div> 
+</div> 
+<!-- Column breaks with col-sm-4--> 
+<div class="container"> 
+<div class="row"> 
+<div class="col-6 col-sm-4 border border-dark p-3">.col-6 .col-sm-4</div> 
+<div class="col-6 col-sm-4 border border-dark p-3">.col-6 .col-sm-4</div> 
+<!-- Force next columns to break to new line at md breakpoint and up --> 
+<div class="w-100 d-none d-md-block"></div> 
+<div class="col-6 col-sm-4 border border-dark p-3">.col-6 .col-sm-4</div> 
+<div class="col-6 col-sm-4 border border-dark p-3">.col-6 .col-sm-4</div> 
+</div> 
+</div>
+
+    <!--One Row, 12 Column Page -->
+<div class="container">
+ <div class="row ">
+<div class="col border border-dark  bg-secondary p-3">English</div>
+<div class="col border border-dark bg-primary p-3">Math</div>
+<div class="col border border-dark p-3 bg-warning">Chemistry</div>
+<div class="col border border-dark p-3 bg-info">Biology</div>
+<div class="col border border-dark p-3 bg-danger">Physics</div>
+<div class="col border border-dark p-3 bg-success">History</div>
+<div class="col border border-dark p-3 bg-warning ">Geography</div>
+<div class="col border border-dark p-3 bg-success">Economics</div>
+<div class="col border border-dark p-3 bg-danger">SAT</div>
+<div class="col border border-dark p-3  bg-primary">Civics</div>
+<div class="col border border-dark p-3 bg-secondary">ICT</div>
+<div class="col border border-dark p-3 bg-info">Arts</div>
+ </div>
+</div>
+
+<!-- Offset classes 1--> 
+<div class="container"> 
+<div class="row"> 
+<div class="col-md-4 border border-white bg-danger">.col-md-4</div> 
+<div class="col-md-4 offset-md-4 border border-white bg-info">.col-md-4 .offset-md-4</div> 
+</div> 
+<div class="row"> 
+<div class="col-md-3 offset-md-3 border border-white bg-primary">.col-md-3 .offset-md-3</div> 
+<div class="col-md-3 offset-md-3 border border-white bg-secondary">.col-md-3 .offset-md-3</div> 
+</div> 
+<div class="row"> 
+<div class="col-md-6 offset-md-3 border border-white bg-success">.col-md-6 .offset-md-3</div> 
+</div> 
+</div> <br>
+ <div class="container text-white"> 
+<div class="row"> 
+<div class="col-md-4 border border-white bg-danger">.col-md-4</div> 
+<div class="col-md-4 me-auto border border-white bg-primary"> Margin on the right </div> 
+</div>
+
+<div class="row"> 
+<div class="col-md-3 ms-md-auto border border-white bg-primary">.col-md-3 .ms-md-auto</div> 
+<div class="col-md-3 ms-md-auto border border-white bg-secondary">.col-md-3 .ms-md-auto</div>  
+</div>
+
+<div class="row "> 
+<div class="col-auto me-auto border border-white bg-warning">.col-auto .me-auto</div> 
+<div class="col-auto border border-white bg-success">.col-auto</div> 
+<div class="m-3 border border-white bg-info">Box with margin on all sides</div> 
+<div class="ms-5 border border-white bg-primary">Margin on the left</div> 
+<div class="mx-auto border border-white bg-secondary" style="width: 200px;">  Centered box </div> 
+<div class="mt-2 mt-md-5 border border-white bg-success"> 
+  Small margin on mobile, large on medium+ screens 
+</div> 
+</div></div>
+<div class="col-3 bg-light p-3 border"> 
+.col-3: width of 25% 
+</div> 
+<div class="col-sm-9 bg-light p-3 border"> .col-sm-9: width of 75% above sm breakpoint 
+</div>
+
+<!---add on this code all “gx-5, gy5, and g-5”---> 
+<div class="container overflow-hidden"> 
+<div class="row g-3">
+<div class="col-6"> 
+<div class="p-3 border bg-light">Custom column padding</div> 
+</div> 
+<div class="col-6"> 
+<div class="p-3 border bg-light">Custom column padding</div> 
+</div> 
+<div class="col-6"> 
+<div class="p-3 border bg-light">Custom column padding</div> 
+</div> 
+<div class="col-6"> 
+<div class="p-3 border bg-light">Custom column padding</div> 
+</div> 
+</div></div> 
+<div class="container">
+  <p>roundimage</p>
+  <img src="https://i.pinimg.com/736x/58/93/e0/5893e0e84e5624ff433168c2ed553888.jpg"class="rounded "alt="mecca image"height="150"width="200"><br>
+  <img src="https://tse4.mm.bing.net/th/id/OIP.6wFh--NeoCqgBDqouBr6UwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"class="rounded-circle"alt="tiktok"height="ss150"width="200"><br>
+  <p>Thumbnail image</p>
+  <img src="https://tse4.mm.bing.net/th/id/OIP.saFn5uf8OTaxMsZrOMTlpwHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"class="img-thumbnail"alt="sophia"height="150"width="200">
+</div><br>
+<div>
+  <figure class="figure">
+    <img src="https://landmarksarchitects.com/wp-content/uploads/2024/11/Famous-Turkey-Landmarks-Istanbul-11122024.jpg" class="figure-img img-fluid ronded" alt="istanbul" width="300" height="200">
+    <figcaption class="figure-caption"> caption(fig):turkey
+ </figcaption>
+  </figure>
+</div>
+<nav class="navbar navbar-expand-lg navbar-light">
+  <div class="container-fluid">
+    <a class="nav bar-brand" href="#">Ministry of Education:cte program</a>
+    <button class="nav bar-brand-toggler" type="button"data-bs-toggle=" collapse"data-bs-target="#navbarNav" aria-controls="navbar-Nav" aria-expanded="false" aria-label="toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-bar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"> <a class="nav-link active"> aria-current="page" href="#">home</a></li>
+        <li class="nav-item"> <a class="nav-link" href="#">Feature</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Pricing</a></li>
+         <li class="nav-item Dropdawn"> <a class="nav-link Dropdawn-toggle" href="link" role="button" data-bs-toggle="Dropdawn">Dropdawn</a>
+          <ul class="Dropdawn-menu">
+            <li><a class="Dropdawn-item" href="#">link</a></li>
+            <li><a class="Dropdawn-item" href="#">another link</a></li>
+            <li><a class="Dropdawn-item" href="#">a third link</a></li>
+          </ul>
+
+
+         </li>
+        <li class="nav-item"><a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Disabled</a></li>
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+<!--dec--27--26-->
+<div class="container mt-3"> 
+<h3>Colored Navbar</h3> 
+</div> 
+<nav class="navbar navbar-expand-sm bg-light navbar-light"> 
+<div class="container-fluid"> 
+<ul class="navbar-nav"> 
+<li class="nav-item"> <a class="nav-link active" href="#">Home</a> </li>  
+<li class="nav-item"> <a class="nav-link" href="#">assesement</a> </li> 
+<li class="nav-item"> <a class="nav-link" href="#">library</a> </li> 
+<li class="nav-item"> <a class="nav-link disabled" href="#">online exam</a> </li> 
+</ul> 
+</div> 
+</nav>
+</div>
+<nav class="navbar navbar-expand-sm bg-secondary navbaar-dark">
+  <div class="container-fluid">
+    <ul class="navbar-nav">
+     <li class="nav-item"> <a class="nav-link active" href="#">home</li>
+      <li class="nav-item"> <a class="nav-link" href="#">library</li>
+        <li class="nav-item"> <a class="nav-link" href="#">assesement</li>
+          <li class="nav-item"> <a class="nav-link disabled" href="#">online exam</li>
+      
+    </ul>
+  </div>
+</nav>
+<nav class="navbar navbar-expand-sm bg-info navbaar-dark">
+  <div class="container-fluid">
+    <ul class="navbar-nav">
+     <li class="nav-item"> <a class="nav-link active" href="#">home</li>
+      <li class="nav-item"> <a class="nav-link" href="#">link</li>
+        <li class="nav-item"> <a class="nav-link" href="#">assesement</li>
+          <li class="nav-item"> <a class="nav-link disabled" href="#">online exam</li>
+      
+    </ul>
+  </div>
+</nav>
+
+</div>
+<nav class="navbar navbar-expand-sm bg-warning navbaar-dark">
+  <div class="container-fluid">
+    <ul class="navbar-nav">
+     <li class="nav-item"> <a class="nav-link active" href="#">home</li>
+      <li class="nav-item"> <a class="nav-link" href="#">link</li>
+        <li class="nav-item"> <a class="nav-link" href="#">assesement</li>
+          <li class="nav-item"> <a class="nav-link disabled" href="#">online exam</li>
+      
+    </ul>
+  </div>
+</nav>
+</div>
+<nav class="navbar navbar-expand-sm bg-success navbaar-dark">
+  <div class="container-fluid">
+    <ul class="navbar-nav">
+     <li class="nav-item"> <a class="nav-link active" href="#">home</li>
+      <li class="nav-item"><a class="nav-link" href="#">link</li>
+        <li class="nav-item"> <a class="nav-link" href="#">assesement</li>
+          <li class="nav-item"> <a class="nav-link disabled" href="#">online exam</li>
+      
+    </ul>
+  </div>
+</nav>
+
+</div>
+<nav class="navbar navbar-expand-sm bg-danger navbaar-light">
+  <div class="container-fluid">
+    <ul class="navbar-nav">
+     <li class="nav-item"> <a class="nav-link active" href="#">home</li>
+      <li class="nav-item"> <a class="nav-link" href="#">link</li>
+        <li class="nav-item"> <a class="nav-link" href="#">assesement</li>
+          <li class="nav-item"> <a class="nav-link disabled" href="#">online exam</li>
+      
+    </ul>
+  </div>
+</nav>
+
+<div class="container mt-3"> 
+<h3>Colored Navbar</h3> 
+</div> 
+<nav class="navbar navbar-expand-sm bg-light navbar-light"> 
+<div class="container-fluid"> 
+<ul class="navbar-nav"> 
+<li class="nav-item"> <a class="nav-link active" href="#">Home</a> </li>  
+<li class="nav-item"> <a class="nav-link" href="#">assesement</a> </li> 
+<li class="nav-item"> <a class="nav-link" href="#">library</a> </li> 
+<li class="nav-item"> <a class="nav-link disabled" href="#">online exam</a> </li> 
+</ul> 
+</div> 
+</nav>
+</div>
+<nav class="navbar navbar-expand-sm bg-secondary navbaar-dark">
+  <div class="container-fluid">
+    <ul class="navbar-nav">
+     <li class="nav-item"> <a class="nav-link active" href="#">home</li>
+      <li class="nav-item"> <a class="nav-link" href="#">library</li>
+        <li class="nav-item"> <a class="nav-link" href="#">assesement</li>
+          <li class="nav-item"> <a class="nav-link disabled" href="#">online exam</li>
+      
+    </ul>
+  </div>
+</nav>
+<nav class="navbar navbar-expand-sm bg-info navbaar-dark">
+  <div class="container-fluid">
+    <ul class="navbar-nav">
+     <li class="nav-item"> <a class="nav-link active" href="#">home</li>
+      <li class="nav-item"> <a class="nav-link" href="#">link</li>
+        <li class="nav-item"> <a class="nav-link" href="#">assesement</li>
+          <li class="nav-item"> <a class="nav-link disabled" href="#">online exam</li>
+      
+    </ul>
+  </div>
+</nav>
+
+</div>
+<nav class="navbar navbar-expand-sm bg-warning navbaar-dark">
+  <div class="container-fluid">
+    <ul class="navbar-nav">
+     <li class="nav-item"> <a class="nav-link active" href="#">home</li>
+      <li class="nav-item"> <a class="nav-link" href="#">link</li>
+        <li class="nav-item"> <a class="nav-link" href="#">assesement</li>
+          <li class="nav-item"> <a class="nav-link disabled" href="#">online exam</li>
+      
+    </ul>
+  </div>
+</nav>
+</div>
+<nav class="navbar navbar-expand-sm bg-success navbaar-dark">
+  <div class="container-fluid">
+    <ul class="navbar-nav">
+     <li class="nav-item"> <a class="nav-link active" href="#">home</li>
+      <li class="nav-item"><a class="nav-link" href="#">link</li>
+        <li class="nav-item"> <a class="nav-link" href="#">assesement</li>
+          <li class="nav-item"> <a class="nav-link disabled" href="#">online exam</li>
+      
+    </ul>
+  </div>
+</nav>
+
+</div>
+<nav class="navbar navbar-expand-sm bg-danger navbaar-light">
+  <div class="container-fluid">
+    <ul class="navbar-nav">
+     <li class="nav-item"> <a class="nav-link active" href="#">home</li>
+      <li class="nav-item"> <a class="nav-link" href="#">link</li>
+        <li class="nav-item"> <a class="nav-link" href="#">assesement</li>
+          <li class="nav-item"> <a class="nav-link disabled" href="#">online exam</li>
+      
+    </ul>
+  </div>
+</nav>
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+ </body>
+</html>
